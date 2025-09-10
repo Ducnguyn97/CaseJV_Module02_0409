@@ -1,0 +1,6 @@
+Manager{ID=M1-003, name=D, baseSalary=2000000.0, coefficient=4.0, bonus=100000.0, responsibility=1000000.0, Total=9100000.0}
+Manager{ID=M1-002, name=C, baseSalary=2000000.0, coefficient=3.5, bonus=100000.0, responsibility=1000000.0, Total=8100000.0}
+Manager{ID=M1-001, name=A, baseSalary=2000000.0, coefficient=3.0, bonus=200000.0, responsibility=1000000.0, Total=7200000.0}
+EmployeeLv2{ID=E2-001, name=E, baseSalary=2000000.0, coefficient=2.1, bonus=100000.0, Total=4300000.0}
+EmployeeLv1{ID=E1-001, name=B, baseSalary=2000000.0, coefficient=1.5, bonus=100000.0, Total=3100000.0}
+EmployeeLv1{ID=E1-002, name=G, baseSalary=2000000.0, coefficient=1.6, bonus=100000.0, Total=3300000.0}
